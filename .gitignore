@@ -1,0 +1,28 @@
+# --- 1. Big Data & Datasets (Ignore everywhere) ---
+data/
+*.csv
+*.mat
+*.zip
+*.rar
+*.xls
+*.xlsx
+
+# --- 2. Model Weights (Ignore massive files everywhere) ---
+*.keras
+*.h5
+*.hdf5
+*.weights
+*.
+models/saved_models/
+
+logs/
+notebooks/logs/
+*.log
+
+__pycache__/
+*.ipynb_checkpoints/
+.vscode/
+
+notebooks/inception-v1-tensorflow2-classification-v1
+notebooks/models/
+notebooks/inception-v1-tensorflow2-classification-v1.tar.gz
